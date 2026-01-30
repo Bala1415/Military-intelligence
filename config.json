@@ -1,0 +1,6 @@
+{
+  "video_source": 1,
+  "model_path": "yolov8n.pt",
+  "conf_threshold": 0.3,
+  "restricted_zone_ratio": 0.7
+}

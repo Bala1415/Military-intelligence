@@ -1,0 +1,4 @@
+networkx
+numpy
+ultralytics
+opencv-python
